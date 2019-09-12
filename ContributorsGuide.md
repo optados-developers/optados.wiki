@@ -14,7 +14,7 @@ As the community of developers grows, it is important to maintain a degree of co
   - be declared `PRIVATE` and have a minimal set of public entities
   - start with the GPL header that is common to all module files
   - be properly annotated with Fortran Documenter (FORD) comments
-* Subroutines that are public should be named with a common prefix associated with the module in which they sit. E.g., the names of public subroutines in `wannierise_mod.F90` start with `wann_`, etc.
+* Subroutines that are public should be named with a common prefix associated with the module in which they sit. E.g., the names of public subroutines in `optados_mod.F90` start with `opt_`, etc.
 * Variable, parameter, function, subroutine and module names should be informative and, in so far as possible, maintain consistency of style with existing names
 * Indentation should be of level 2, and is enforced thanks to the [fprettify](https://github.com/pseewald/fprettify/) code. See [below](#automatic-pre-commits-spaces-indentation-) for instructions on how to automatically format your code.
 
@@ -27,7 +27,7 @@ There are a number of different types of documentation associated with the distr
 FORD annotations should be included in all code that is developed
 
 ## Test suite
-A set of tests is provided with Wannier90, in the folder `test-suite`.
+A set of tests is provided with Optados, in the folder `test-suite`.
 If you add new functionality, **it is required that you also add the respective tests** to make sure the functionality always behaves as expected. 
 
 Try to add only tests that run within a few seconds. In most cases, this is possible (tests do not need to be converged, just need to check that the functionality is working as expected).
@@ -88,7 +88,7 @@ If you want, you can check *all* (matching) files by running `pre-commit run --a
 
 # GitHub repository and management of pull requests
 
-The Git repository for the development of the Wannier90 code is hosted on GitHub:
+The Git repository for the development of the Optados code is hosted on GitHub:
 https://github.com/optados-developers/optados
 
 We adopt the branching model described here:
@@ -108,7 +108,7 @@ While working on a branch/fork, merge the develop branch back into it often in o
 New official releases of the code will be tagged as `vX.Y` (major releases) or `vX.Y.Z` (minor releases).
 
 ## Necessary conditions for a pull request to be accepted
-Pull requests made on the `develop` branch will go to the Wannier Developers' Group for consideration. Here is a checklist of necessary conditions that must be met for a pull request to be accepted:
+Pull requests made on the `develop` branch will go to the Optados Developers' Group for consideration. Here is a checklist of necessary conditions that must be met for a pull request to be accepted:
 
 * The coding style has been adopted
 * `CHANGE.log` has been updated 
