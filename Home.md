@@ -13,6 +13,5 @@ Read the file `test-suite/README` in the repository.
 
 ## Misc
 
-[[References and useful links|ReferencesAndLinks]]
 
 [[Making a release|Making-A-Release]]
